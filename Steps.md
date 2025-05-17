@@ -1,4 +1,4 @@
-# Just download these diles to a new folder
+# Just download these files to a new folder
 #Open the folder in cmd or terminal
 # Instal Python dependencies:
 ## cmd
